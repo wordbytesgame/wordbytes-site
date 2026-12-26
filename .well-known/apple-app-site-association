@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["96LKRYK7K4.com.winuxnomacs.wordbytes"],
+        "components": [
+          { "/": "/link-up", "#": "?*", "comment": "A Link-Up challenge: the puzzle is in the part after #" }
+        ]
+      }
+    ]
+  }
+}

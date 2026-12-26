@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+  --text: #f2faff;
+  --soft: #b9c7da;
+  --gold: #ffd977;
+}
+
+* { box-sizing: border-box; }
+
+/* What shows past the page's ends when it is pulled. */
+html { background: #0d0f29; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+  background: linear-gradient(#050817, #0d0f29);
+  color: var(--text);
+  font: 1.125rem/1.55 ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+main { max-width: 34rem; }
+
+img { width: min(15rem, 62vw); height: auto; }
+
+h1 { margin: 1.25rem 0 0.5rem; font-size: clamp(1.9rem, 7vw, 2.6rem); line-height: 1.15; }
+
+h2 { margin: 2rem 0 0.25rem; font-size: 1.3rem; color: var(--gold); }
+
+p { margin: 0.75rem 0; color: var(--soft); }
+
+strong { color: var(--text); }
+
+ol {
+  margin: 1.5rem auto;
+  padding: 1.1rem 1.25rem 1.1rem 2.5rem;
+  max-width: 28rem;
+  text-align: left;
+  background: rgb(255 255 255 / 7%);
+  border-radius: 1rem;
+}
+
+li + li { margin-top: 0.5rem; }
+
+a { color: var(--gold); }
